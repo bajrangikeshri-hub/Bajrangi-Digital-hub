@@ -4,9 +4,9 @@ An unofficial student digital marketing campaign concept created for the ADOBE D
 
 > **Disclaimer:** This is an academic concept only. It is not affiliated with Britannia Industries Limited, is not an official brand campaign and is not for sale. The visual uses an original biscuit illustration and does not reproduce official packaging or logos.
 
-## Project files
+## Live project dashboard\n\nOpen the [interactive campaign dashboard](dashboard.html) to view campaign KPIs, a performance trend chart, platform contribution, CTR and CPC. It includes a demo view and a manual-results mode for entering verified figures from Meta Insights.\n\n### Dashboard preview\n\n![Your 4 PM Break campaign dashboard preview](dashboard-preview.svg)\n\n*Preview uses illustrative simulated figures, not actual campaign performance.*\n\n## Project files
 
-- `index.html` — responsive campaign microsite with original SVG poster, campaign strategy, social captions, Story poll, Reel script, two-day calendar, indicative budget, KPIs and an interactive dashboard.
+- `index.html` — responsive campaign microsite with original SVG poster, campaign strategy, social captions, Story poll, Reel script, two-day calendar and indicative budget.\n- `dashboard.html` — standalone interactive campaign analytics dashboard with demo and manual-results modes.\n- `dashboard-preview.svg` — dashboard preview image displayed above.
 - `campaign-plan.md` — complete written campaign plan and reporting formulas.
 
 ## Campaign snapshot
