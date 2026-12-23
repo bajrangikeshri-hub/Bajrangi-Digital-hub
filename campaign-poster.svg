@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="NutriChoice oat biscuit student campaign poster">
+<rect width="600" height="420" fill="#2f6b3a"/>
+<circle cx="300" cy="245" r="150" fill="#ffd45c"/>
+<text x="300" y="68" text-anchor="middle" font-family="Georgia" font-size="54" font-weight="bold" fill="#fff6e3">NutriChoice</text>
+<text x="300" y="104" text-anchor="middle" font-size="20" fill="#fff6e3">Oat biscuits for your 4 PM break</text>
+<defs><g id="b"><circle r="68" fill="#b97a35"/><circle r="60" fill="#dfa85a"/><circle r="48" fill="none" stroke="#b97a35" stroke-width="4" stroke-dasharray="2 12"/><g fill="#8a5423"><circle cx="-20" cy="-14" r="6"/><circle cx="18" cy="-20" r="5"/><circle cx="4" cy="8" r="7"/><circle cx="-12" cy="26" r="5"/><circle cx="28" cy="18" r="6"/></g></g></defs>
+<use href="#b" transform="translate(220 270) rotate(-15)"/><use href="#b" transform="translate(375 255) rotate(20)"/><use href="#b" transform="translate(300 215)"/>
+<text x="300" y="402" text-anchor="middle" font-size="14" fill="#fff6e3">Unofficial student concept. Not affiliated with Britannia. Not for sale.</text>
+</svg>
